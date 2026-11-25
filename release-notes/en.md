@@ -4,7 +4,7 @@ What changes for you in each version of the app. The newest version is first.
 
 ## Unreleased
 
-No change.
+- Fixed: after an update, the app could show a blank screen if you had signed in. If it is still blank, close the app and open it again.
 
 ## 0.1.4 - 2026-10-31
 

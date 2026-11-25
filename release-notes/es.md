@@ -4,7 +4,7 @@ Lo que cambia para ti en cada versión de la app. La versión más nueva va prim
 
 ## Unreleased
 
-No change.
+- Corregido: tras una actualización, la app podía salir en blanco si habías iniciado sesión. Si sigue en blanco, cierra la app y vuelve a abrirla.
 
 ## 0.1.4 - 2026-10-31
 

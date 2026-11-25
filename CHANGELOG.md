@@ -4,7 +4,7 @@ Technical changes, newest first. What a user sees of a version goes to `release-
 
 ## Unreleased
 
-No change.
+- Blank screen after an update for a signed-in user (SW-4, SW-6): `respond` of `sw.js` matched with `ignoreSearch`, and the oldest entry won, the page stored under the sign-in return `./?code=…&state=…`, which `refresh` never replaced. A deploy that changes the import map then left that old page with modules it cannot resolve. New `cacheKey(url)` drops the query for each `put` and `match`; the cache is `pwa-template-shell-v6`, so activation deletes the v5 entries.
 
 ## 0.1.4 - 2026-10-31
 
