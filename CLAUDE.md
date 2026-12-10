@@ -19,6 +19,15 @@ npm run ds                         # copy the design system again from ../pwa-de
 Read `.claude/conventions/` (loaded at session start): GIT, WRITING, CANONICAL,
 WORKFLOW, AUTONOMY, ARCHITECTURE, RELEVANT-FILES.
 
+## UX and UI rules
+
+UI and UX work follows the fleet rules (MUST, MUST NOT, SHOULD, SHOULD NOT, each with a source):
+- [`~/.claude/custom/reference/ux-rules.md`](../../../.claude/custom/reference/ux-rules.md): behaviour.
+- [`~/.claude/custom/reference/ui-rules.md`](../../../.claude/custom/reference/ui-rules.md): the visual system and the DESIGN.md contract.
+- [`../pwa-design-system/DESIGN.md`](../pwa-design-system/DESIGN.md): the shared look, its tokens and its Do's and Don'ts.
+
+Audit an app with `/prompt:run pwa-ux-audit`; close gaps with `/prompt:run pwa-ux-fix`.
+
 ## Changelog and release notes
 
 - `CHANGELOG.md` is the technical record, in English.
